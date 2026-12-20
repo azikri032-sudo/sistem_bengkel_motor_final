@@ -1,0 +1,236 @@
+
+/* =====================================
+   GLOBAL
+===================================== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f3f6f4;
+    color: #343a40;
+}
+
+.content-wrapper {
+    background: linear-gradient(135deg, #f3f6f4 0%, #e8f0eb 100%) !important;
+    min-height: 100vh;
+}
+
+.content-header h1 {
+    font-weight: 700;
+    color: #173b2a;
+    font-size: 26px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8eee9;
+    font-weight: 600;
+}
+
+.card-body {
+    background-color: #ffffff;
+}
+
+/* =====================================
+   SIDEBAR BENGKELKU
+===================================== */
+
+.main-sidebar,
+.app-sidebar {
+    background: linear-gradient(180deg, #0d3022, #092419) !important;
+}
+
+/* Logo */
+
+.brand-link,
+.sidebar-brand {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 10px !important;
+    min-height: 85px;
+    background: transparent !important;
+    border-bottom: 1px solid rgba(255,255,255,0.12) !important;
+}
+
+.brand-link .brand-image {
+    float: none !important;
+    max-height: 60px !important;
+    max-width: 95% !important;
+    width: auto !important;
+    margin: 0 !important;
+    object-fit: contain;
+}
+
+/* Menu Sidebar */
+
+.main-sidebar .nav-sidebar .nav-link,
+.app-sidebar .nav-sidebar .nav-link {
+    color: #e4eee8 !important;
+    border-radius: 7px;
+    margin: 3px 8px;
+    padding: 11px 14px;
+    transition: all 0.2s ease;
+}
+
+.main-sidebar .nav-sidebar .nav-link:hover,
+.app-sidebar .nav-sidebar .nav-link:hover {
+    background-color: rgba(35, 180, 91, 0.18) !important;
+    color: #ffffff !important;
+}
+
+/* Menu aktif */
+
+.main-sidebar .nav-sidebar .nav-link.active,
+.app-sidebar .nav-sidebar .nav-link.active {
+    background: linear-gradient(90deg, #16834a, #20a65b) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Ikon menu */
+
+.main-sidebar .nav-sidebar .nav-icon,
+.app-sidebar .nav-sidebar .nav-icon {
+    color: #b8e5c8;
+    margin-right: 7px;
+}
+
+/* Header kategori menu */
+
+.main-sidebar .nav-header,
+.app-sidebar .nav-header {
+    color: #8eb9a0 !important;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding-top: 18px;
+}
+
+/* =====================================
+   HEADER ATAS
+===================================== */
+
+.main-header,
+.app-header {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e5ebe7 !important;
+}
+
+/* =====================================
+   CARD
+===================================== */
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    font-weight: 600;
+    background-color: #ffffff;
+    border-bottom: 1px solid #edf0ed;
+}
+
+.card-title {
+    color: #173b2a;
+    font-weight: 600;
+}
+
+/* =====================================
+   BUTTON
+===================================== */
+
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #16834a;
+    border-color: #16834a;
+}
+
+.btn-primary:hover {
+    background-color: #116b3b;
+    border-color: #116b3b;
+}
+
+/* =====================================
+   TABLE
+===================================== */
+
+.table thead th {
+    background-color: #eaf3ed;
+    color: #173b2a;
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* =====================================
+   FORM
+===================================== */
+
+.form-control,
+.custom-select {
+    border-radius: 6px;
+}
+
+.form-control:focus,
+.custom-select:focus {
+    border-color: #16834a;
+    box-shadow: 0 0 0 0.15rem rgba(22,131,74,0.15);
+}
+/* BACKGROUND UTAMA SEMUA HALAMAN */
+html,
+body,
+.app-wrapper,
+.app-main,
+.app-content,
+.content-wrapper {
+    background-color: #e8f0eb !important;
+}
+
+.app-content {
+    min-height: 100vh;
+}
+
+.app-content-header {
+    background-color: #e8f0eb !important;
+}
+/* =====================================
+   BACKGROUND MOTIF MOTOR
+===================================== */
+
+.app-wrapper,
+.app-main,
+.app-content,
+.content-wrapper {
+    background-color: #e8f0eb !important;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='140' viewBox='0 0 180 140'%3E%3Cg fill='none' stroke='%23173b2a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='.10'%3E%3Ccircle cx='48' cy='95' r='18'/%3E%3Ccircle cx='130' cy='95' r='18'/%3E%3Cpath d='M48 95 L70 60 L95 95 L130 95 L110 58 L85 58 L70 60 M95 95 L105 75 L130 95 M105 75 L122 58 M70 60 L60 45 M115 45 L130 45'/%3E%3C/g%3E%3C/svg%3E") !important;
+
+    background-repeat: repeat !important;
+    background-size: 180px 140px !important;
+}
+/* IKON PROFIL ADMIN DI NAVBAR */
+.app-header .navbar-nav .nav-item.dropdown > .nav-link::before {
+    content: "\f2bd";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 18px;
+    margin-right: 8px;
+    color: #16834a;
+}
